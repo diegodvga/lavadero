@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LavaCar Express</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>LavaCar Express</h1>
+    <nav>
+      <a href="index.html" class="active">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+   <section class="hero">
+  <div class="hero-content">
+    <h2>Bienvenido a LavaCar Express</h2>
+    <p>El mejor cuidado para tu vehículo</p>
+  </div>
+</section>
+
+
+    <section class="servicios">
+      <h2>Nuestros Tipos de Lavado</h2>
+      <div class="cards">
+        <div class="card" onclick="abrirModal('basico')">
+          <h3>Lavado Básico</h3>
+        </div>
+        <div class="card" onclick="abrirModal('premium')">
+          <h3>Lavado Premium</h3>
+        </div>
+        <div class="card" onclick="abrirModal('interior')">
+          <h3>Limpieza Interior</h3>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 LavaCar Express</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="cerrar" onclick="cerrarModal()">&times;</span>
+      <div id="modal-info"></div>
+    </div>
+  </div>
+</body>
+</html>
